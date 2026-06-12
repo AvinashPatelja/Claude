@@ -10,7 +10,7 @@ If DAB is not recognized:
 
 > dab --version
 
-## Connection String:
+Connection String:
 > dab init --database-type mssql --connection-string "Server=workorder.cobqxubuodey.us-east-1.rds.amazonaws.com,1433;Database=IdentityDB;Persist Security Info=True;User=admin;Password=Oxygen07;TrustServerCertificate=True;MultipleActiveResultSets=True;" --config dab-config.json --host-mode Development
 
 Add tables:
