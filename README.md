@@ -23,3 +23,43 @@ Add tables:
 
 DAB Start:
 > dab start
+
+
+
+Install MCP (Add the below json in claude_desktop_config.json):
+
+"mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+	"sqlserver": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://localhost:5000/mcp"
+      ]
+    },
+	"filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Projects\\Practice\\AgenticAI\\MCP"
+      ]
+    },
+    "rest-api": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "dkmaker-mcp-rest-api"
+      ],
+      "env": {
+        "REST_BASE_URL": "https://pijeen-api-fbe7enamdhcue6bp.canadacentral-01.azurewebsites.net/",
+        "HEADER_Accept": "application/json"
+      }
+    }
+  },
