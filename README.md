@@ -61,5 +61,12 @@ Install MCP (Add the below json in claude_desktop_config.json):
         "REST_BASE_URL": "https://pijeen-api-fbe7enamdhcue6bp.canadacentral-01.azurewebsites.net/",
         "HEADER_Accept": "application/json"
       }
+    },
+	"excel": {
+        "command": "cmd",
+        "args": ["/c", "npx", "--yes", "@negokaz/excel-mcp-server"],
+        "env": {
+            "EXCEL_MCP_PAGING_CELLS_LIMIT": "4000"
+        }
     }
   },
